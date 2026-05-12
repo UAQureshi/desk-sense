@@ -2,7 +2,7 @@
 
 A complete **desk height monitoring system** for the terminal: hardware (under-desk HC-SR04P ultrasonic sensor on an ESP32), firmware, and a terminal prompt pill that tracks how long you've been sitting or standing — turning **red with "STAND UP!" / "SIT DOWN!"** after 30 minutes.
 
-> **Live demo:** integrates seamlessly into your **zsh prompt** and **GitHub Copilot CLI / Claude Code statuslines** via [`terminal-wolverine`](https://github.com/umar/terminal-wolverine).
+> **Live demo:** integrates seamlessly into your **zsh prompt** and **GitHub Copilot CLI / Claude Code statuslines** via [`terminal-wolverine`](https://github.com/uaqureshi/terminal-wolverine).
 
 ## Quick start
 
