@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "segments": [
+        {
+          "type": "command",
+          "style": "diamond",
+          "foreground": "#ecfccb",
+          "background": "#166534",
+          "foreground_templates": [
+            "{{ if contains \"[ALERT]\" .Output }}#ffffff{{ else if contains \"[WARN]\" .Output }}#111827{{ else if contains \"[OFFLINE]\" .Output }}#f3f4f6{{ else }}#ecfccb{{ end }}"
+          ],
+          "background_templates": [
+            "{{ if contains \"[ALERT]\" .Output }}#b91c1c{{ else if contains \"[WARN]\" .Output }}#f59e0b{{ else if contains \"[OFFLINE]\" .Output }}#4b5563{{ else if contains \"[STAND]\" .Output }}#2563eb{{ else if contains \"[IDLE]\" .Output }}#6b7280{{ else }}#166534{{ end }}"
+          ],
+          "template": " {{ .Output }} ",
+          "properties": {
+            "shell": "bash",
+            "command": "desk-sense prompt"
+          }
+        }
+      ]
+    }
+  ]
+}

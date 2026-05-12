@@ -1,0 +1,6 @@
+# Desk Sense ESP32 firmware - native ESP-IDF project
+cmake_minimum_required(VERSION 3.16)
+
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(desk_sense_esp32)
+
